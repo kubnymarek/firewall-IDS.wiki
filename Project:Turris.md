@@ -1,3 +1,1 @@
-Odkazy: * [Project:Turris](https://www.turris.cz/cs/)
-        * [zive/turris](http://www.zive.cz/)
-        * [Twitter Turrisu](twitter.com)
+Odkazy: [CZ.NIC](https://www.nic.cz/public_media/IT14/prezentace/Bedrich_Kosata.pdf)
